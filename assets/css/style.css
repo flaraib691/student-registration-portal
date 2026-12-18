@@ -246,11 +246,40 @@ button { cursor: pointer; }
     color: white;
     max-width: 650px;
     letter-spacing: -2px;
+
+      /* Animation */
+     animation: headingReveal 1.2s ease-out both;
 }
 
 .hero h1 em {
     font-style: normal;
     color: var(--gold-light);
+    display: inline-block;
+    animation: goldReveal 1.2s ease-out 0.5s both;
+}
+
+@keyframes headingReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes goldReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .hero-content > p {
