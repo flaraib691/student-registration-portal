@@ -1,5 +1,5 @@
 <?php
-$host   = "sql105.bytecluster.com";
+$host = "sql105.byetcluster.com";
 $dbname = "if0_43720628_student_registration";
 $dbuser = "if0_43720628";
 $dbpass = "RubinAaa@6789";
