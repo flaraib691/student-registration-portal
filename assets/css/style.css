@@ -48,6 +48,7 @@ button { cursor: pointer; }
     color: white;
 }
 
+
 /* =========================================
    NAVBAR
 ========================================= */
@@ -98,8 +99,9 @@ button { cursor: pointer; }
     margin-top: 2px;
 }
 
+/* DESKTOP NAV LINKS */
 .topbar nav {
-    display: flex;
+    display: flex !important;
     align-items: center;
     gap: 35px;
 }
@@ -111,14 +113,15 @@ button { cursor: pointer; }
     transition: var(--transition);
 }
 
-.topbar nav a:hover { color: var(--gold); }
+.topbar nav a:hover {
+    color: var(--gold);
+}
 
 .topbar nav .nav-cta {
     padding: 13px 21px;
     background: var(--navy);
     color: white;
     border-radius: 4px;
-    transition: var(--transition);
 }
 
 .topbar nav .nav-cta:hover {
@@ -127,22 +130,21 @@ button { cursor: pointer; }
     transform: translateY(-3px);
 }
 
-/* Hamburger hidden on desktop */
+/* HAMBURGER HIDDEN ON DESKTOP */
 .menu-toggle {
     display: none !important;
 }
 
 /* MOBILE NAVBAR */
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
+
     .topbar {
         padding: 15px 5%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
         flex-wrap: wrap;
         gap: 15px;
     }
 
+    /* Show hamburger */
     .menu-toggle {
         display: block !important;
         background: var(--navy);
@@ -152,24 +154,30 @@ button { cursor: pointer; }
         padding: 7px 12px;
         border-radius: 5px;
         cursor: pointer;
+        margin-left: auto;
     }
 
+    /* Hide links initially */
     .topbar nav {
         display: none !important;
         width: 100%;
         flex-direction: column;
         align-items: flex-start;
         gap: 18px;
-        padding: 20px 0;
+        padding: 20px;
+        background: var(--navy);
+        border-radius: 8px;
     }
 
+    /* Show links after hamburger click */
     .topbar nav.active {
         display: flex !important;
     }
 
     .topbar nav a {
         width: 100%;
-        font-size: 12px;
+        color: white;
+        font-size: 13px;
     }
 
     .topbar nav .nav-cta {
