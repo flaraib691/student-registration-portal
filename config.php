@@ -1,8 +1,8 @@
 <?php
-$host = "localhost";
-$dbname = "student_registration";
-$dbuser = "root";
-$dbpass = "";
+$host   = "sql105.bytecluster.com";
+$dbname = "if0_43720628_student_registration";
+$dbuser = "if0_43720628";
+$dbpass = "RubinAaa@6789";
 
 try {
     $pdo = new PDO(
@@ -14,9 +14,7 @@ try {
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
         ]
     );
-
 } catch (PDOException $e) {
     die("Database Error: " . $e->getMessage());
 }
 ?>
-
