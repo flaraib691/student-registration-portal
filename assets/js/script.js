@@ -1,4 +1,3 @@
-
 const form = document.getElementById("studentForm");
 
 const panels = [
@@ -165,6 +164,26 @@ prevBtn.addEventListener("click", function () {
             });
 
     }
+
+});
+
+// SIDEBAR NAVIGATION
+
+steps.forEach((step, index) => {
+
+    step.style.cursor = "pointer";
+
+    step.addEventListener("click", function () {
+
+        showStep(index);
+
+        document
+            .getElementById("registration")
+            .scrollIntoView({
+                behavior: "smooth"
+            });
+
+    });
 
 });
 
