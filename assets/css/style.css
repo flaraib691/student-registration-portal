@@ -1285,3 +1285,38 @@ footer > span {
     .dashboard-header h1 { font-size: 24px; }
     .dashboard-content { grid-template-columns: 1fr; }
 }
+
+
+/* NEW EDUCATION LOGO */
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    background: #101E36;
+    border: 1px solid #D9AD55;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.brand-logo svg {
+    width: 43px;
+    height: 43px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .brand-logo {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+    }
+
+    .brand-logo svg {
+        width: 37px;
+        height: 37px;
+    }
+}

@@ -36,7 +36,19 @@ $_SESSION['captcha_b'] = random_int(1, 9);
 
     <a href="#" class="brand">
 
-        <span class="brand-mark">S</span>
+       <span class="brand-mark brand-logo">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 17 L32 7 L59 17 L32 27 Z" fill="#D9AD55"/>
+        <path d="M14 21 V31 Q32 43 50 31 V21"
+              fill="none" stroke="#D9AD55" stroke-width="3"/>
+        <path d="M57 18 V32" stroke="#D9AD55" stroke-width="2.5"/>
+        <text x="32" y="48" text-anchor="middle"
+              font-size="23" font-weight="800"
+              fill="#FFFFFF" font-family="Arial">S</text>
+        <path d="M12 53 Q22 49 32 55 Q42 49 52 53"
+              fill="none" stroke="#D9AD55" stroke-width="2.5"/>
+    </svg>
+</span>
 
         <span>
             STUDENT
@@ -1125,7 +1137,19 @@ $_SESSION['captcha_b'] = random_int(1, 9);
 
     <a href="#" class="brand footer-brand">
 
-        <span class="brand-mark">S</span>
+    <span class="brand-mark brand-logo">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 17 L32 7 L59 17 L32 27 Z" fill="#D9AD55"/>
+        <path d="M14 21 V31 Q32 43 50 31 V21"
+              fill="none" stroke="#D9AD55" stroke-width="3"/>
+        <path d="M57 18 V32" stroke="#D9AD55" stroke-width="2.5"/>
+        <text x="32" y="48" text-anchor="middle"
+              font-size="23" font-weight="800"
+              fill="#FFFFFF" font-family="Arial">S</text>
+        <path d="M12 53 Q22 49 32 55 Q42 49 52 53"
+              fill="none" stroke="#D9AD55" stroke-width="2.5"/>
+    </svg>
+</span>
 
         <span>
             STUDENT
