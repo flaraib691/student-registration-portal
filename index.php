@@ -18,7 +18,7 @@ $_SESSION['captcha_b'] = random_int(1, 9);
 
     <title> Student Registration Portal</title>
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
