@@ -29,6 +29,7 @@ $_SESSION['captcha_b'] = random_int(1, 9);
 
 <body>
 
+ 
 <!-- NAVBAR -->
 
 <header class="topbar">
@@ -44,7 +45,15 @@ $_SESSION['captcha_b'] = random_int(1, 9);
 
     </a>
 
-    <nav>
+    <!-- Hamburger Button -->
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        type="button">
+        ☰
+    </button>
+
+    <nav id="navMenu">
 
         <a href="#about">About</a>
 
@@ -59,6 +68,7 @@ $_SESSION['captcha_b'] = random_int(1, 9);
     </nav>
 
 </header>
+
 
 
 <!-- HERO SECTION -->

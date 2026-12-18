@@ -255,6 +255,51 @@ button {
 
 }
 
+/* HAMBURGER MENU */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 768px) {
+
+    .topbar {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .topbar nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .topbar nav.active {
+        display: flex;
+    }
+
+    .topbar nav a {
+        width: 100%;
+    }
+
+}
+
+
 
 /* =========================================
    HERO SECTION
